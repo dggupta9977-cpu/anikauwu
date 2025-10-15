@@ -1,2 +1,2 @@
 # anikauwu
-hi click here for more
+hi click here https://clipitx.com/anikauwu for more
